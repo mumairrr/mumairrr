@@ -50,4 +50,4 @@
 
 ### 📬 Reach me
 
-📧 **mohamadumair842@gmail.com** · 🔗 [LinkedIn](https://www.linkedin.com/in/umeir-mohamed/) · 🌐 [Portfolio](https://gsyncd.com/umeir-mohamed/)
+📧 **umeir1999@gmail.com** · 🔗 [LinkedIn](https://www.linkedin.com/in/umeir-mohamed/) · 🌐 [Portfolio](https://gsyncd.com/umeir-mohamed/)
